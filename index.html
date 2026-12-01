@@ -3,20 +3,42 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Advent of AI Slop entry</title>
-    <meta name="description" content="Made for Advent of AI Slop, December 2026." />
+    <title>Perfectly Normal Fishtank</title>
+    <meta
+      name="description"
+      content="A perfectly normal fishtank. The fish behave normally at all times, as long as you keep watching."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="My Advent of AI Slop entry" />
-    <meta property="og:description" content="Made for Advent of AI Slop, December 2026." />
+    <meta property="og:title" content="Perfectly Normal Fishtank" />
+    <meta
+      property="og:description"
+      content="A perfectly normal fishtank. The fish behave normally at all times, as long as you keep watching."
+    />
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/preview.png" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
     <script type="module" src="./src/badge.ts"></script>
     <script type="module" src="./src/main.ts"></script>
   </head>
   <body>
     <!-- day: the day of December this was made for, 1 to 24. -->
     <advent-badge day="1"></advent-badge>
-    <main id="app"></main>
+    <main id="app">
+      <canvas id="tank" aria-label="A fishtank with eight fish. They are behaving normally."></canvas>
+      <div id="placard">
+        <strong>Perfectly Normal Fishtank</strong>
+        <span id="placard-rule"></span>
+        <span id="placard-count" hidden></span>
+      </div>
+      <aside id="report" hidden>
+        <button id="report-close" type="button" aria-label="Dismiss report">&times;</button>
+        <h2>Incident report</h2>
+        <p id="report-away"></p>
+        <ol id="report-list"></ol>
+        <footer>Filed by the snail. The snail sees everything.</footer>
+      </aside>
+      <button id="sound" type="button" aria-pressed="false">Sound: off</button>
+    </main>
   </body>
 </html>
